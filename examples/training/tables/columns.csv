@@ -1,0 +1,4 @@
+column,dtype,rows,missing,missing_pct
+region,object,147,0,0.000000
+month,datetime64[ns],147,0,0.000000
+consumption,float64,147,6,4.081633

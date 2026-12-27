@@ -1,0 +1,2 @@
+raw_rows,validated_rows,full_duplicates,key_duplicates_raw,key_duplicates_canonical,range_violations,missing_original,imputed,imputed_pct,mean_before_imputation,mean_after_imputation,missing_month_keys,unexpected_month_keys,schema_failure_cases_before,schema_failure_cases_after
+147,144,2,2,3,1,6,7,4.861111,551.058394,540.149306,0,0,53,0
